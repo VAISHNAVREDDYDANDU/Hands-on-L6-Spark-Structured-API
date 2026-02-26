@@ -1,0 +1,15 @@
+========== Task 3: Genre Loyalty Scores - Top 10 ==========
+Rank   user_id      top_genre    total_plays    top_genre_plays    loyalty_score
+---------------------------------------------------------------------------
+1      user_62      Classical    8              5                  0.6250
+2      user_31      Rock         5              3                  0.6000
+3      user_77      Jazz         5              3                  0.6000
+4      user_78      Jazz         5              3                  0.6000
+5      user_93      Pop          7              4                  0.5714
+6      user_38      Hip-Hop      8              4                  0.5000
+7      user_25      Jazz         8              4                  0.5000
+8      user_87      Rock         14             7                  0.5000
+9      user_39      Hip-Hop      6              3                  0.5000
+10     user_1       Classical    12             6                  0.5000
+
+Top listener: user_62 with loyalty score 0.62 (Classical)
